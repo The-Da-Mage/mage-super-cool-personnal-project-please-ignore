@@ -83,8 +83,8 @@ export const load = {
 				"jump-down": 9
 			}
 		});
-		loadSprite("coin-icon", "./assets/Coins_UI.png");
-		loadSprite("star-icon", "./assets/Stars_UI.png");
+		loadSprite("coin-icon", "./assets/Coins_Ui.png");
+		loadSprite("star-icon", "./assets/Stars_Ui.png");
 		loadSprite("brick-tileset", "./assets/Brick_Tileset.png", {
 			sliceX: 3,
 			sliceY: 4,
